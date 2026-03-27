@@ -1,4 +1,4 @@
-# Bitcoin Price Forecasting — CSC1181 Group 13
+# Bitcoin Price Forecasting
 
 A machine learning project that forecasts Bitcoin closing prices using SARIMAX, XGBoost, and Random Forest models with lag-based feature engineering.
 
